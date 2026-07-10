@@ -1,0 +1,479 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|c:\\users\\lenovo\\desktop\\new folder\\degree\\ad\\assignment\\25044949 p.shangethana\\smartmedpharmacy\\smartmedpharmacy\\customer\\frmcustomersettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmcustomersettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|c:\\users\\lenovo\\desktop\\new folder\\degree\\ad\\assignment\\25044949 p.shangethana\\smartmedpharmacy\\smartmedpharmacy\\customer\\frmorderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmorderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|c:\\users\\lenovo\\desktop\\new folder\\degree\\ad\\assignment\\25044949 p.shangethana\\smartmedpharmacy\\smartmedpharmacy\\admin\\frmmanagecustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanagecustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|c:\\users\\lenovo\\desktop\\new folder\\degree\\ad\\assignment\\25044949 p.shangethana\\smartmedpharmacy\\smartmedpharmacy\\customer\\frmmedicinedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmmedicinedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmmanagemedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanagemedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmdashboardcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmdashboardcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmdasboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmdasboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmdasboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmdasboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmcustomerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmcustomerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmcustomerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\common\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\common\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmorderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmorderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmlowstockalerts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmlowstockalerts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmmanagecustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanagecustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmprescriptionupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmprescriptionupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmmanagemedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmmanagemedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmprescriptionupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmprescriptionupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmsearchmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmsearchmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\customer\\frmsearchmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\customer\\frmsearchmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\admin\\frmadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\admin\\frmadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\smartmedpharmacy\\common\\frmcustomerregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ED0638-9E07-4A2F-AD43-086E53DA174B}|SmartMedPharmacy\\SmartMedPharmacy.csproj|solutionrelative:smartmedpharmacy\\common\\frmcustomerregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 233,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmCustomerSettings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerSettings.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmCustomerSettings.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerSettings.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmCustomerSettings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:08:01.011Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmOrderHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmOrderHistory.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmOrderHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:07:51.171Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmManageCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageCustomer.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:07:26.554Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMedicineDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmMedicineDetails.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmMedicineDetails.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmMedicineDetails.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmMedicineDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:05:43.091Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmManageMedicine.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageMedicine.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageMedicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:05:22.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDashboardCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmDashboardCustomer.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmDashboardCustomer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmDashboardCustomer.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmDashboardCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:11:24.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmCustomerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerDashboard.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmCustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerDashboard.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmCustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:20:29.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmCustomerProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAswMwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T15:41:53.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCustomerProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmCustomerProfile.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmCustomerProfile.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmCustomerProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T15:41:49.863Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmManageOrders.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageOrders.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T14:39:31.706Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Program.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Program.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T14:27:42.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmOrderHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmOrderHistory.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAvwJQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:29:24.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmLowStockAlerts.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmLowStockAlerts.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmLowStockAlerts.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmLowStockAlerts.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmLowStockAlerts.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAvwAQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:25:06.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmReports.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmReports.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmReports.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmReports.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmReports.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAD4vx0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:12:27.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmReports.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmReports.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmReports.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmReports.cs [Design]",
+              "RelativeToolTip": "..\\..\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmReports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:12:25.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmPrescriptionUpload.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAUwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:11:16.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmPrescriptionUpload.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs [Design]",
+              "RelativeToolTip": "..\\..\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPrescriptionUpload.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:11:14.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmPlaceOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAkwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:09:27.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmPlaceOrder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmPlaceOrder.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPlaceOrder.cs [Design]",
+              "RelativeToolTip": "..\\..\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmPlaceOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:09:26.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmSearchMedicine.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAADwvxwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:08:22.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmSearchMedicine.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Customer\\frmSearchMedicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmSearchMedicine.cs [Design]",
+              "RelativeToolTip": "..\\..\\SmartMedPharmacy\\SmartMedPharmacy\\Customer\\frmSearchMedicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:08:21.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmDasboardAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwBwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:07:07.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmDasboardAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs [Design]",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmDasboardAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:07:05.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmAdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmAdminDashboard.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmAdminDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmAdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:06:35.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmManageOrders.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageOrders.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAiwPgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:02:35.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmManageCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageCustomer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwBQBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:54:30.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmManageMedicine.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\Admin\\frmManageMedicine.cs",
+              "ViewState": "AgIAABkBAAAAAAAAAAD4vxkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:51:45.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frmCustomerRegister.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\common\\frmCustomerRegister.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\common\\frmCustomerRegister.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\common\\frmCustomerRegister.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\common\\frmCustomerRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:50:16.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\common\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "SmartMedPharmacy\\common\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\New folder\\Degree\\AD\\Assignment\\25044949 P.Shangethana\\SmartMedPharmacy\\SmartMedPharmacy\\common\\FrmLogin.cs",
+              "RelativeToolTip": "SmartMedPharmacy\\common\\FrmLogin.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:47:39.31Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
